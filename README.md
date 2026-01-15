@@ -191,4 +191,4 @@ This project is for educational and portfolio purposes.
 
 ---
 
-**Made with ❤️ by Chidwipak Kuppani**
+**Made by Chidwipak Kuppani**
